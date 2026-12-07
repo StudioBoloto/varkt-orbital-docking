@@ -57,6 +57,6 @@ python -m pip install -r requirements.txt
 ## Материалы
 
 - [Предварительный отчёт](docs/report/varkt-orbital-docking-preliminary-report.pdf)
+- [Презентация проекта](docs/presentation/Lunokhody_KSP_Cosmic.pptx)
 - [Сборки аппаратов и инструкция по установке](ksp/craft/README.md)
-
-Ссылка на общую папку с видео, редактируемыми документами и крупными файлами будет добавлена после подготовки комплекта.
+- [Видеоотчёт и крупные файлы на Яндекс Диске](https://disk.yandex.ru/d/1G5LwwiTjKUDVQ)
