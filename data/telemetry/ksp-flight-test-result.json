@@ -1,0 +1,42 @@
+{
+  "docked": true,
+  "dock_ut_s": 46634.431387257835,
+  "combined_vessel": "Vektor-80",
+  "orbit_m": {
+    "periapsis": 99403.97262519109,
+    "apoapsis": 100403.48575706244
+  },
+  "commnet": {
+    "target": {
+      "connected": true,
+      "strength": 0.9999999773091328,
+      "ut_s": 3367.2955279537155
+    },
+    "chaser": {
+      "connected": true,
+      "strength": 0.999998904903846,
+      "ut_s": 3369.2555279537137
+    },
+    "combined": {
+      "connected": true,
+      "strength": 0.9999997225033386,
+      "ut_s": 46634.47138725783
+    }
+  },
+  "transfers": {
+    "LiquidFuel": {
+      "donor_before": 367.5006103515625,
+      "donor_after": 363.900634765625,
+      "receiver_before": 46.487876892089844,
+      "receiver_after": 50.0878791809082,
+      "transferred": 3.6000022888183594
+    },
+    "Oxidizer": {
+      "donor_before": 449.16741943359375,
+      "donor_after": 444.76739501953125,
+      "receiver_before": 56.81851577758789,
+      "receiver_after": 61.2185173034668,
+      "transferred": 4.400001525878906
+    }
+  }
+}
