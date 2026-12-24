@@ -1,5 +1,6 @@
 # Generated KSP craft files are kept byte-for-byte as exported by the game.
 *.craft -diff
+*.sfs binary
 
 # Binary publication artifacts.
 *.pdf binary
